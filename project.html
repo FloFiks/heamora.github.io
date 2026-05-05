@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание проекта | NewSkills</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="project-page">
+    <div class="background-blobs">
+        <div class="blob circle-1"></div>
+        <div class="blob circle-2"></div>
+    </div>
+
+<nav class="navbar">
+    <a href="javascript:void(0)" class="glass-back" onclick="history.back()">
+        <i class="fas fa-arrow-left"></i>
+        <span>Назад</span>
+    </a>
+
+    <a href="index.html" class="logo-link">
+        <div class="logo">New<span>Skills</span></div>
+    </a>
+
+    <div class="nav-wrapper">
+        <ul class="nav-links">
+            <li><a href="tech.html">Технологии</a></li>
+        </ul>
+        <a href="project.html" class="btn-glow">Создать платформу</a>
+    </div>
+</nav>
+
+    <main class="container">
+        <div class="project-title-section">
+            <label class="field-label-main">Название вашего проекта</label>
+            <input type="text" id="project-name" class="main-name-input" placeholder="Введите название здесь...">
+        </div>
+
+        <section class="info-grid">
+            <div class="info-box">
+                <h3><i class="fas fa-align-left"></i> Описание проекта</h3>
+                <textarea class="edit-area" id="project-desc" placeholder="Расскажите кратко о сути проекта..."></textarea>
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-book"></i> Учебный предмет</h3>
+                <select id="subject-select" class="custom-input" onchange="handleSubjectChange()">
+                    <option value="" disabled selected>Выбрать предмет...</option>
+                    <option value="Биология">Биология</option>
+                    <option value="Математика">Математика</option>
+                    <option value="Физика">Физика</option>
+                    <option value="Информатика">Информатика</option>
+                    <option value="История">История</option>
+                    <option value="custom">-- Вписать свой --</option>
+                </select>
+                
+                <input type="text" id="custom-subject-input" class="custom-input" style="display:none; margin-top:15px;" placeholder="Введите название предмета...">
+            </div>
+
+            <div class="info-box">
+                <h3><i class="fas fa-users"></i> Аудитория</h3>
+                <select id="class-select" class="custom-input">
+                    <option value="" disabled selected>Выбрать курс...</option>
+                    <option value="5 класс">5 класс</option>
+                    <option value="6 класс">6 класс</option>
+                    <option value="7 класс">7 класс</option>
+                    <option value="8 класс">8 класс</option>
+                    <option value="1 курс">1 курс</option>
+                    <option value="2 курс">2 курс</option>
+                    <option value="3 курс">3 курс</option>
+                    <option value="4 курс">4 курс</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="hero-action">
+            <button class="btn-launch pulse" onclick="runProject()">
+                <i class="fas fa-rocket"></i> ЗАПУСТИТЬ ПРОЕКТ
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

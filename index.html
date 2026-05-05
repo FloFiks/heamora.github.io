@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewSkills | Обучение будущего</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+</head>
+<body onload="renderProjects()">
+    <div class="progress-bar"></div>
+
+<nav class="navbar">
+    <a href="index.html" class="logo-link">
+        <div class="logo">New<span>Skills</span></div>
+    </a>
+
+    <div class="nav-wrapper">
+        <ul class="nav-links">
+            <li><a href="tech.html">Технологии</a></li>
+            <li><a href="javascript:void(0)" onclick="showMyProjects()">Проекты</a></li>
+        </ul>
+        <a href="project.html" class="btn-glow">Создать платформу</a>
+    </div>
+</nav>
+
+    <header class="hero">
+        <div class="background-blobs">
+            <div class="blob circle-1"></div>
+            <div class="blob circle-2"></div>
+        </div>
+        <div class="hero-content">
+            <span class="badge">EdTech Solutions</span>
+            <h1>Внедрение <br><span class="gradient-text">обучающих систем</span></h1>
+            <p>Мы разрабатываем и внедряем современные веб-приложения для эффективного образования.</p>
+        </div>
+    </header>
+
+    <section class="grid-section" id="projects-container">
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
